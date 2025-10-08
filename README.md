@@ -1,3 +1,4 @@
 # first_repositories
-This is my first repository
-author - sakshi
+This is my first repository.
+<br>
+Author - Sakshi
